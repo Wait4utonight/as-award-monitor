@@ -75,7 +75,7 @@ ASIA_ORIGINS = [
 US_WEST = ['LAX', 'SFO', 'SAN', 'SEA']
 MAX_POINTS = 95000
 
-# ==================== 3 SEARCH CONFIGS ====================
+# ==================== 2 SEARCH CONFIGS ====================
 CONFIGS = [
     {
         'name': 'go_sep',
@@ -87,19 +87,11 @@ CONFIGS = [
     },
     {
         'name': 'go_nyd',
-        'description': '亚洲→美西 2026-12-31~2027-01-04',
+        'description': '亚洲→美西 2026-12-31~2027-01-05',
         'origins': ASIA_ORIGINS,
         'destinations': US_WEST,
-        'target_dates': ['2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04'],
-        'calendar_dates': ['2026-12-31', '2027-01-02'],
-    },
-    {
-        'name': 'rt_dec',
-        'description': '美西→亚洲 2026-12-09~12-12',
-        'origins': US_WEST,
-        'destinations': ASIA_ORIGINS,
-        'target_dates': ['2026-12-09', '2026-12-10', '2026-12-11', '2026-12-12'],
-        'calendar_dates': ['2026-12-10'],
+        'target_dates': ['2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04', '2027-01-05'],
+        'calendar_dates': ['2026-12-31', '2027-01-02', '2027-01-05'],
     },
 ]
 CONFIG_BY_NAME = {c['name']: c for c in CONFIGS}
