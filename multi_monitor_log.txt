@@ -2205,3 +2205,4 @@
 [2026-12-14T12:32:45.896661+08:00] AGG: shards=16 ok=16 aborted=0 blocked=0 queries=240/240 new=0 degraded=False
 [2026-12-14T13:03:00.523539+08:00] AGG: shards=16 ok=16 aborted=0 blocked=0 queries=240/240 new=0 degraded=False
 [2026-12-14T13:32:39.943072+08:00] AGG: shards=16 ok=16 aborted=0 blocked=0 queries=240/240 new=0 degraded=False
+[2026-12-15T08:48:42.714232+08:00] AGG: shards=16 ok=16 aborted=0 blocked=0 queries=240/240 new=2 degraded=False
