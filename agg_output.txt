@@ -1,25 +1,7 @@
 Shards: 16 (ok=16 aborted=0 blocked=0) | queries ok 240/240 (100%) | degraded=False
-  REAPPEARED [go_sep]: SIN-LAX_2027-09-17_85000 (gone 317.5h)
-  REAPPEARED [go_sep]: SIN-LAX_2027-09-18_85000 (gone 326.9h)
-  REAPPEARED [go_sep]: SIN-LAX_2027-09-19_85000 (gone 1092.0h)
-  REAPPEARED [go_sep]: BKK-LAX_2027-09-17_85000 (gone 333.5h)
-  REAPPEARED [go_sep]: BKK-LAX_2027-09-18_85000 (gone 311.5h)
-  REAPPEARED [go_sep]: BKK-LAX_2027-09-19_85000 (gone 782.5h)
-  REAPPEARED [go_sep]: BKK-SEA_2027-09-17_85000 (gone 315.0h)
-  REAPPEARED [go_sep]: BKK-SEA_2027-09-18_85000 (gone 782.5h)
-  REAPPEARED [go_sep]: KUL-LAX_2027-09-18_85000 (gone 334.0h)
-  REAPPEARED [go_sep]: KUL-LAX_2027-09-19_85000 (gone 314.0h)
-  REAPPEARED [go_sep]: KUL-SFO_2027-09-18_85000 (gone 356.0h)
-  REAPPEARED [go_sep]: KUL-SFO_2027-09-19_85000 (gone 1211.0h)
-  REAPPEARED [go_sep]: KUL-SEA_2027-09-18_85000 (gone 298.4h)
-  REAPPEARED [go_sep]: KUL-SEA_2027-09-19_85000 (gone 782.5h)
-  REAPPEARED [go_sep]: HKG-LAX_2027-09-17_75000 (gone 574.5h)
-  REAPPEARED [go_sep]: HKG-LAX_2027-09-18_75000 (gone 637.0h)
-  REAPPEARED [go_sep]: HKG-LAX_2027-09-19_75000 (gone 1383.5h)
-  REAPPEARED [go_sep]: SGN-LAX_2027-09-17_85000 (gone 574.5h)
-  REAPPEARED [go_sep]: SGN-LAX_2027-09-18_85000 (gone 637.0h)
-  REAPPEARED [go_sep]: SGN-LAX_2027-09-19_85000 (gone 228.5h)
-  REAPPEARED [go_sep]: SGN-SFO_2027-09-18_85000 (gone 637.0h)
-WeChat: pushed 21 new deal(s).
+  REAPPEARED [go_sep]: BKK-SEA_2027-09-19_85000 (gone 111.5h)
+  DISAPPEARED [go_sep]: BKK-SEA_2027-09-17_85000
+  DISAPPEARED [go_sep]: BKK-SEA_2027-09-18_85000
+WeChat: pushed 1 new deal(s).
 
-Aggregate done: shards=16 (ok=16 aborted=0 blocked=0) | queries 240/240 | new deals 21 | degraded=False
+Aggregate done: shards=16 (ok=16 aborted=0 blocked=0) | queries 240/240 | new deals 1 | degraded=False
